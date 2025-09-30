@@ -1,0 +1,41 @@
+{
+  "users": {
+    "default-user-id": {
+      "id": "default-user-id",
+      "email": "usuario@notion.com",
+      "username": "Usuario Padrão",
+      "password": "hashed-password",
+      "avatar": null,
+      "fullName": "Usuário do Sistema",
+      "preferences": null,
+      "createdAt": "2025-09-29T23:03:43.041Z",
+      "updatedAt": "2025-09-29T23:03:43.041Z"
+    }
+  },
+  "pages": {},
+  "databases": {
+    "c0351346-e09a-4528-886f-62a56972a6a7": {
+      "pageId": "test-page-1",
+      "title": "Minha Base de Dados Teste",
+      "description": "Teste de persistência",
+      "id": "c0351346-e09a-4528-886f-62a56972a6a7",
+      "createdAt": "2025-09-29T19:53:16.777Z",
+      "updatedAt": "2025-09-29T19:53:16.777Z"
+    },
+    "22af7c16-dbd4-443f-a5a9-d97979af63c7": {
+      "pageId": "test-page-2",
+      "title": "Segunda Base de Dados",
+      "description": "Testando salvamento assíncrono",
+      "id": "22af7c16-dbd4-443f-a5a9-d97979af63c7",
+      "cover": null,
+      "icon": null,
+      "createdAt": "2025-09-29T19:56:57.788Z",
+      "updatedAt": "2025-09-29T19:56:57.788Z"
+    }
+  },
+  "databaseProperties": {},
+  "databaseRows": {},
+  "databaseRowValues": {},
+  "databaseViews": {},
+  "lastSaved": "2025-09-29T23:08:53.993Z"
+}
